@@ -10,7 +10,7 @@ Türkiye'deki hobi havacıları, üniversite İHA takımları ve **Teknofest** y
 
 ---
 
-## 🚀 Mevcut Özellikler (v10.0.0 - Temel Sürüm)
+## 🚀 Mevcut Özellikler (v10.0.0 Faz 1 - Temel Sürüm)
 
 * **🇹🇷 Tam Türkçe Dil Desteği:** INAV menüleri, sensör kalibrasyon adımları, uçuş modları ve hata mesajlarının Türkçe arayüz uyarlaması.
 * **🎨 Özel AK-TULPAR Teması:** Uzun süreli saha ve masaüstü çalışmalarında göz yormayan, modern ve kontrastlı yeni arayüz tasarımı.
